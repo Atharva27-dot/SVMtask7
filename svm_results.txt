@@ -1,0 +1,27 @@
+==== SVM RESULTS ON BREAST CANCER DATASET ====
+Features used for 2D visualization:
+1. mean radius
+2. mean texture
+
+Linear SVM:
+- Test accuracy: 0.8684
+- 5-fold CV accuracy: mean = 0.8788, std = 0.0237
+
+RBF SVM (with GridSearchCV):
+- Best parameters: {'svc__C': 1, 'svc__gamma': 0.1}
+- Test accuracy: 0.8947
+- 5-fold CV accuracy: mean = 0.8963, std = 0.0231
+
+Classification report for RBF SVM (test set):
+              precision    recall  f1-score   support
+
+   malignant       0.86      0.86      0.86        42
+      benign       0.92      0.92      0.92        72
+
+    accuracy                           0.89       114
+   macro avg       0.89      0.89      0.89       114
+weighted avg       0.89      0.89      0.89       114
+
+Confusion matrix for RBF SVM (test set):
+[[36  6]
+ [ 6 66]]
