@@ -61,6 +61,4 @@ The following will be produced:
 
 ---
 
-## 📌 Author
-Generated as part of **Task 7 SVM implementation**.
 
